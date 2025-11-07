@@ -9,9 +9,63 @@
         <p class="subtitle">Desarrollador Web Fullstack</p>
         <p class="description">Técnico en Programación</p>
         <div class="hero-line"></div>
+        <a href="/CVAlvarezBruno2025.pdf" download class="cv-button" aria-label="Descargar CV">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar CV
+        </a>
     </div>
     <div class="scroll-indicator">
         <span>scroll</span>
         <div class="scroll-line"></div>
     </div>
 </section>
+
+<style>
+    .cv-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 28px;
+        margin-top: 1.5rem;
+        background-color: var(--black);
+        color: var(--white);
+        text-decoration: none;
+        border: 2px solid var(--black);
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all var(--transition);
+        cursor: pointer;
+        opacity: 0;
+        animation: fadeInUp 1s ease-out 0.8s forwards;
+    }
+
+    .cv-button:hover {
+        background-color: transparent;
+        color: var(--black);
+        transform: translateY(-5px);
+        box-shadow: 0 5px 20px var(--shadow);
+    }
+
+    .cv-button:active {
+        transform: translateY(-2px);
+    }
+
+    .cv-button svg {
+        transition: transform 0.3s ease;
+    }
+
+    .cv-button:hover svg {
+        transform: translateY(3px);
+    }
+
+    @media (max-width: 768px) {
+        .cv-button {
+            padding: 12px 24px;
+            font-size: 0.95rem;
+        }
+    }
+</style>
